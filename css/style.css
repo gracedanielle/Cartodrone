@@ -16,7 +16,43 @@
    - les classes ajoutées par le JavaScript (.ouvert, .actif…)
      sont listées ici, en commentaire, pour s'y retrouver.
    ========================================================= */
+header{
+  background-color: #C2C120;
+  display: flex;
+  justify-content: center;
+}
+.liste {
+   list-style: none;
+   color: white;
+   display: flex;
+   gap: 10px;
+}
 
+.liste a {
+   text-decoration: none;
+   font-size: 18px;
+   color: white;
+   justify-content: space-between;
+   margin-right:2rem;
+}
+.liste a:hover{
+  background-color: black;
+  border-radius: 30px;
+  background-attachment:scroll;
+}
+.logo{
+  margin-right:13rem;
+}
+.sol{
+  display: flex;
+  justify-content: center;
+  color:#3E9D3E;
+  font-size: 30px;
+}
+button{
+  display: flex;
+  justify-content: center;
+}
 /* ===== VARIABLES : charte graphique ===== */
 
 
