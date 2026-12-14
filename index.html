@@ -13,9 +13,16 @@
 </head>
 
 <body>
-  <header>
+  <header class="entete">
     <img class="logo" src="image b3/logo.png" alt="logo du site" width="200px" height="200px">
-    <nav aria-label="Menu principal">
+
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu-principal">
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="sr-only">Menu</span>
+    </button>
+    <nav class="menu" id="menu-principal" aria-label="Menu principal">
       <ul class="liste">
         <li><a href="index.html" aria-current="page">Accueil</a></li>
         <li><a href="pages/cartographie.html">Cartographie</a></li>
@@ -34,7 +41,7 @@
      <img src="image b3/horizon.jpg" alt="image d'accueil" width="500" height="250">
     <p class="sol">La pédologie: une science fondamentale dans l'adaptation de l'agriculture et des sols</p>
     <hr>
-    <button>Contacter l’équipe pédologie ></button>
+    <button class="bouton">Contacter l’équipe pédologie ></button>
     <p>Qu’est ce que la pédologie ?</p>
     <p>
       La pédologie est la science qui étudie les sols sous tous leurs aspects :

@@ -11,9 +11,15 @@
   <script src="../js/script.js" defer></script>
 </head>
 <body>
-  <header>
+  <header class="entete">
     <img class="logo" src="../image b3/logo.png" alt="logo du site" width="200px" height="200px">
-    <nav aria-label="Menu principal">
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu-principal">
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="sr-only">Menu</span>
+    </button>
+    <nav class="menu" id="menu-principal" aria-label="Menu principal">
       <ul class="liste">
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
