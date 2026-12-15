@@ -16,9 +16,13 @@
    - les classes ajoutées par le JavaScript (.ouvert, .actif…)
      sont listées ici, en commentaire, pour s'y retrouver.
    ========================================================= */
-header{
-  display: flex;
-  justify-content: center;
+
+/* ===== OUTIL : texte lisible seulement par les lecteurs d'écran ===== */
+:root{
+  --couleur-fond:#fffaf0;
+}
+body{
+  background-color: var(--couleur-fond);
 }
 .sr-only {
   position: absolute;
@@ -28,7 +32,9 @@ header{
   clip-path: inset(50%);
   white-space: nowrap;
 }
-.liste {
+
+/* ===== EN-TÊTE COLLANT ===== */
+.entete {
   position: sticky;
   top: 0;
   z-index: 10;
@@ -36,13 +42,15 @@ header{
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  min-height: 20px;
   padding: 0 1rem;
-  background-color:#C2C120 ;
-  color: white;
+}
+.menu{
+  background-color: #C2C120;
+  margin-bottom: 120px;
 }
 .logo{
-  margin-right: 500px;
+  margin-bottom: 10px;
+  
 }
 .burger {
   display: flex;
@@ -60,11 +68,98 @@ header{
   height: 3px;
   background-color: black;
 }
+
 .burger:focus-visible,
 .retour-haut:focus-visible,
 .menu a:focus-visible {
-  outline: 3px solid cornflowerblue;
+  outline: 3px solid ;
   outline-offset: 2px;
+}
+.bouton{
+  text-decoration: none;
+  color: white;
+  padding-left: 0;
+  padding-right: 0;
+}
+hr{
+  border: 3px solid #6FB56A;
+  display: flex;
+  justify-content: center;
+  width: 40%;
+}
+.sol{
+  display:flex;
+  justify-content: center;
+  color:#6FB56A
+}
+/*fichier analyse*/
+.analyse{
+  background-image: url("../image b3/Analyse.png");
+  width: 100vh;
+}
+/*Fichier contact*/
+.conteneur {
+    display: flex;
+    justify-content:left;
+    gap: 5px;
+    padding: 0;
+}
+
+.fraction {
+    flex: 1;
+}
+
+.contact {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.contact img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.fraction h2 {
+    margin-bottom: 20px;
+}
+
+/*Formulaire*/
+.message input {
+   width: 200px;
+   height: 50px;
+   border-radius: 10px;
+   transition: 0.4s ease;
+}
+
+.message textarea {
+   width: 200px;
+   height: 50px;
+   border-radius: 10px;
+   transition: 0.4s ease;
+}
+
+.message input:hover,
+.message textarea:hover {
+   border: 2px solid #3F8A35;
+   outline: none;
+   box-shadow: 0 0 8px grey;
+}
+
+.message button {
+   width: 100px;
+   height: 50px;
+   border-radius: 10px;
+   background-color: #3F8A35;
+   color: white;
+   border: none;
+   cursor: pointer;
+   transition: transform 0.4s ease;
+   font-size: medium;
+}
+.message button:hover {
+   transform: scale(1.1);
 }
 /* Téléphone : le menu est caché tant que .ouvert n'est pas posée */
 .menu {
@@ -86,19 +181,20 @@ header{
   display: block;
   padding: 0.6rem 0.75rem;
   border-left: 4px solid transparent;
-  color: green;
   text-decoration: none;
+  color:white;
+  font-size: x-large;
+  font-family:Georgia, 'Times New Roman', Times, serif;
 }
 
 .menu a:hover {
-  background-color: yellow;
+  background-color: green;
 }
-/* Lien de la section visible */
-.menu a.actif {
-  border-left-color: black;
-  background-color: blue;
-  font-weight: bold;
-}
+
+
+
+
+
 /* Ordinateur : menu horizontal, plus de burger */
 @media (min-width: 700px) {
   .burger {
@@ -123,7 +219,65 @@ header{
   }
 
   .menu a.actif {
-    border-bottom-color: var(--soleil);
+    border-bottom-color: black;
+  }
+}
+
+
+/* Téléphone : le menu est caché tant que .ouvert n'est pas posée */
+.menu {
+  display: none;
+  width: 100%;
+}
+
+.menu.ouvert {
+  display: block;
+}
+
+.menu ul {
+  margin: 0;
+  padding: 0 0 0.75rem;
+  list-style: none;
+}
+
+.menu a {
+  display: block;
+  padding: 0.6rem 0.75rem;
+  border-left: 4px solid transparent;
+  color: black;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  background-color: white;
+}
+
+
+/* Ordinateur : menu horizontal, plus de burger */
+@media (min-width: 700px) {
+  .burger {
+    display: none;
+  }
+
+  .menu {
+    display: block;
+    width: auto;
+  }
+
+  .menu ul {
+    display: flex;
+    gap: 0.25rem;
+    padding: 0;
+  }
+
+  .menu a {
+    border-left: 0;
+    border-bottom: 4px solid transparent;
+    padding: 1rem 0.75rem 0.75rem;
+  }
+
+  .menu a.actif {
+    border-bottom-color: black
   }
 }
 .bouton{
@@ -131,7 +285,7 @@ header{
   justify-content: center;
   background-color: #6FB56A;
   border: solid black 1px;
-  color:white;
+  color:black;
   font-size: xx-large;
   margin-left: 35%;
 }
@@ -156,3 +310,15 @@ header{
 
 
 /* ===== RESPONSIVE ===== */
+/*reponsive téléphone fichier contact*/
+@media screen and (max-width: 767px) {
+
+    .conteneur {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .fraction {
+        width: 100%;
+    }
+}

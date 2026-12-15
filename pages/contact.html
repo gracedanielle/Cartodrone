@@ -1,17 +1,20 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Contactez l'auteur du projet CartoDrone pour une question ou une demande de conseil.">
+  <meta name="description"
+    content="Contactez l'auteur du projet CartoDrone pour une question ou une demande de conseil.">
   <title>Contact — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
+
 <body>
   <header class="entete">
-    <img class="logo" src="../image b3/logo.png" alt="logo du site" width="200px" height="200px">
+    <img class="logo" src="../image b3/logo.png" alt="logo du site" width="100px" height="100px">
     <button class="burger" type="button" aria-expanded="false" aria-controls="menu-principal">
       <span class="burger-barre" aria-hidden="true"></span>
       <span class="burger-barre" aria-hidden="true"></span>
@@ -32,7 +35,56 @@
   </header>
 
   <main>
-    <h1>Contact</h1>
+    <div class="conteneur">
+      <section class="fraction">
+        <h2>Contactez-nous</h2>
+        <div class="contact">
+          <img src="../image b3/tlephone.jpg" alt="téléphone" width="20px" height="20px">
+          <p>+225 0749279980 / 0594451743</p>
+        </div>
+        <div class="contact">
+          <img src="../image b3/email.png" alt="téléphone" width="20px" height="20px">
+          <p>cartodrone@gmail.com</p>
+        </div>
+        <div class="contact">
+          <img src="../image b3/localisation.avif" alt="téléphone" width="30px" height="30px">
+          <p>Côte d'Ivoire Yamoussoukro</p>
+        </div>
+      </section>
+
+
+      <section class="fraction">
+        <h2>Suivez-nous</h2>
+        <div class="contact">
+          <img src="../image b3/youtube.avif" alt="téléphone" width="20px" height="20px">
+          <p>CartoDrone Group</p>
+        </div>
+        <div class="contact">
+          <img src="../image b3/facebook.webp" alt="téléphone" width="20px" height="20px">
+          <p>CartoDrone Group</p>
+        </div>
+        <div class="contact">
+          <img src="../image b3/tiktok.png" alt="téléphone" width="20px" height="20px">
+          <p>CartoDrone Group</p>
+        </div>
+      </section>
+    </div>
+    <section>
+      <h2>Envoyez-nous un message</h2>
+      <div class="message">
+      <form>
+        <label>Nom :</label>
+        <input type="text" id="nom" placeholder="Nom">
+        <label>Prénom :</label>
+        <input type="text" id="prenom" placeholder="Prénom"><br><br><br>
+        <label>Email :</label>
+        <input type="text" id="email" placeholder="email">
+        <label>Message :</label>
+        <textarea id="message" placeholder="Votre message" height="100"></textarea>
+        <button type="submit">Envoyer</button>
+      </form>
+      </div>
+    </section>
 
     <!-- TODO :
       Formulaire de contact amélioré : en plus du nom, de l'e-mail et du message,
@@ -46,4 +98,5 @@
     <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
   </footer>
 </body>
+
 </html>
