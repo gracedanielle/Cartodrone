@@ -52,7 +52,101 @@ const besoinsCultures = [
     textures: ["sablo-limoneuse", "limoneuse", "limono-argileuse"], // textures favorables
     aVerifier: true,                 // booléen : passez à false une fois les valeurs vérifiées
     source: "À compléter (fiche technique, cours AG4…)" // texte : d'où viennent ces valeurs
-  }
+  },
+ {
+    id: "tomate",
+    nom: "Tomate",
+    nomScientifique: "Solanum lycopersicum",
+    rendementVise: 30,
+    phMin: 6.0,
+    phMax: 7.0,
+    azote: 120,
+    phosphore: 60,
+    potassium: 150,
+    matiereOrganiqueMin: 3,
+    textures: ["sablo-limoneuse", "limoneuse", "limono-argileuse"],
+    aVerifier: true,
+    source: "À compléter (fiche technique, cours AG4…)"
+  },
+  {
+    id: "banane",
+    nom: "Banane",
+    nomScientifique: "Musa spp.",
+    rendementVise: 30,
+    phMin: 5.5,
+    phMax: 7.0,
+    azote: 150,
+    phosphore: 40,
+    potassium: 300,
+    matiereOrganiqueMin: 3,
+    textures: ["sablo-limoneuse", "limoneuse", "limono-argileuse"],
+    aVerifier: true,
+    source: "À compléter (fiche technique, cours AG4…)"
+  },
+  {
+    id: "manioc",
+    nom: "Manioc",
+    nomScientifique: "Manihot esculenta",
+    rendementVise: 10.9,             // t/ha racines fraîches : rendement obtenu avec engrais NPK à Yamoussoukro (Séry, 2017, ch. 9.5.4)
+    phMin: 4,                        // pH toléré : 4 à 7,5 (Séry, 2017, ch. 1.3, d'après Silvestre et Arraudeau, 1983)
+    phMax: 7.5,
+    phOptimum: 5.5,                  // pH optimum cité dans la thèse
+    azote: 60,                       // ⚠ besoins N-P-K NON donnés dans la thèse : valeurs indicatives, à sourcer
+    phosphore: 30,
+    potassium: 100,
+    matiereOrganiqueMin: 1.5,        // ⚠ non donné dans la thèse : valeur indicative
+    textures: ["sableuse", "sablo-limoneuse"], // thèse : « sablo-limoneuse ou argilo-sableuse » ; « argilo-sableuse » n'est pas dans la liste du brief
+    pluviometrieMm: [1000, 2000],    // pluviométrie annuelle jugée satisfaisante (Séry, 2017, ch. 1.3)
+    aVerifier: true,                 // pH et texture viennent de la thèse ; N-P-K et matière organique restent à sourcer
+    source: "Séry Drolet J.-M. (2017), thèse INP-HB, ch. 1.3 (pH, texture, pluviométrie) et ch. 9.5.4 (rendement)"
+  },
+  {
+    id: "arachide",
+    nom: "Arachide",
+    nomScientifique: "Arachis hypogaea",
+    rendementVise: 2,
+    phMin: 5.5,
+    phMax: 7.0,
+    azote: 20,
+    phosphore: 40,
+    potassium: 40,
+    matiereOrganiqueMin: 1.5,
+    textures: ["sableuse", "sablo-limoneuse", "limoneuse"],
+    aVerifier: true,
+    source: "À compléter (fiche technique, cours AG4…)"
+  },
+  {
+    id: "soja",
+    nom: "Soja",
+    nomScientifique: "Glycine max",
+    rendementVise: 2,
+    phMin: 5.5,
+    phMax: 7.0,
+    azote: 20,
+    phosphore: 40,
+    potassium: 60,
+    matiereOrganiqueMin: 2,
+    textures: ["sablo-limoneuse", "limoneuse", "limono-argileuse"],
+    aVerifier: true,
+    source: "À compléter (fiche technique, cours AG4…)"
+  },
+  {
+    id: "ananas",
+    nom: "Ananas",
+    nomScientifique: "Ananas comosus",
+    rendementVise: 40,
+    phMin: 4.5,
+    phMax: 6.0,
+    azote: 200,
+    phosphore: 40,
+    potassium: 300,
+    matiereOrganiqueMin: 2,
+    textures: ["sableuse", "sablo-limoneuse", "limoneuse"],
+    aVerifier: true,
+    source: "À compléter (fiche technique, cours AG4…)"
+  },
+
+
 
   // TODO : ajoutez vos cultures ici, avec exactement les mêmes champs et les mêmes unités.
   // N'oubliez pas la virgule entre deux objets du tableau.

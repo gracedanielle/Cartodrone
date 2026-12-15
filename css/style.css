@@ -95,7 +95,21 @@ hr{
 /*fichier analyse*/
 .analyse{
   background-image: url("../image b3/Analyse.png");
-  width: 100vh;
+  background-attachment: fixed;
+  object-fit: contain;
+
+}
+/*Fichier Cartographie*/
+.carto{
+  width: 720px;
+  height: 500px;
+  object-fit: cover;
+}
+.contenu{
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  gap:50px
 }
 /*Fichier contact*/
 .conteneur {
@@ -190,9 +204,6 @@ hr{
 .menu a:hover {
   background-color: green;
 }
-
-
-
 
 
 /* Ordinateur : menu horizontal, plus de burger */
