@@ -75,12 +75,7 @@ body{
   outline: 3px solid ;
   outline-offset: 2px;
 }
-.bouton{
-  text-decoration: none;
-  color: white;
-  padding-left: 0;
-  padding-right: 0;
-}
+
 hr{
   border: 3px solid #6FB56A;
   display: flex;
@@ -94,10 +89,15 @@ hr{
 }
 /*fichier analyse*/
 .analyse{
-  background-image: url("../image b3/Analyse.png");
+  background-color: white;
+  width: 60%;
+ margin-left: 300px;
+ padding: 15px;
+}
+.grace{
+  background-image: url("../image b3/analysesol.png");
   background-attachment: fixed;
   object-fit: contain;
-
 }
 /*Fichier Cartographie*/
 .carto{
@@ -118,6 +118,7 @@ hr{
     gap: 5px;
     padding: 0;
 }
+/*Fichier A propos*/
 
 .fraction {
     flex: 1;
@@ -293,12 +294,12 @@ hr{
 }
 .bouton{
   display: flex;
-  justify-content: center;
+  justify-content:center;
+   margin-left: 200px;
   background-color: #6FB56A;
-  border: solid black 1px;
-  color:black;
+  color:white;
   font-size: xx-large;
-  margin-left: 35%;
+  text-decoration: none;
 }
 
 
