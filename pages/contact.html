@@ -14,7 +14,7 @@
 
 <body>
   <header class="entete">
-    <img class="logo" src="../image b3/logo.png" alt="logo du site" width="100px" height="100px">
+    <img class="logo" src="../images/logo.png" alt="logo du site" width="100px" height="100px">
     <button class="burger" type="button" aria-expanded="false" aria-controls="menu-principal">
       <span class="burger-barre" aria-hidden="true"></span>
       <span class="burger-barre" aria-hidden="true"></span>
@@ -39,15 +39,15 @@
       <section class="fraction">
         <h2>Contactez-nous</h2>
         <div class="contact">
-          <img src="../image b3/tlephone.jpg" alt="téléphone" width="20px" height="20px">
+          <img src="../images/tlephone.jpg" alt="téléphone" width="20px" height="20px">
           <p>+225 0749279980 / 0594451743</p>
         </div>
         <div class="contact">
-          <img src="../image b3/email.png" alt="téléphone" width="20px" height="20px">
+          <img src="../images/email.png" alt="téléphone" width="20px" height="20px">
           <p>cartodrone@gmail.com</p>
         </div>
         <div class="contact">
-          <img src="../image b3/localisation.avif" alt="téléphone" width="30px" height="30px">
+          <img src="../images/localisation.avif" alt="téléphone" width="30px" height="30px">
           <p>Côte d'Ivoire Yamoussoukro</p>
         </div>
       </section>
@@ -56,15 +56,15 @@
       <section class="fraction">
         <h2>Suivez-nous</h2>
         <div class="contact">
-          <img src="../image b3/youtube.avif" alt="téléphone" width="20px" height="20px">
+          <img src="../images/youtube.avif" alt="téléphone" width="20px" height="20px">
           <p>CartoDrone Group</p>
         </div>
         <div class="contact">
-          <img src="../image b3/facebook.webp" alt="téléphone" width="20px" height="20px">
+          <img src="../images/facebook.webp" alt="téléphone" width="20px" height="20px">
           <p>CartoDrone Group</p>
         </div>
         <div class="contact">
-          <img src="../image b3/tiktok.png" alt="téléphone" width="20px" height="20px">
+          <img src="../images/tiktok.png" alt="téléphone" width="20px" height="20px">
           <p>CartoDrone Group</p>
         </div>
       </section>
@@ -72,18 +72,36 @@
     <section>
       <div class="message">
         <h2>Envoyez-nous un message</h2>
-      <form>
-        <label>Nom :</label>
-        <input type="text" id="nom" placeholder="Nom"><br><br>
-        <label>Prénom :</label>
-        <input type="text" id="prenom" placeholder="Prénom"><br><br>
-        <label>Email :</label>
-        <input type="text" id="email" placeholder="email"><br><br>
-        <label>Message :</label>
-        <textarea id="message" placeholder="Votre message" height="100"></textarea><br><br>
-        <button type="submit">Envoyer</button>
-      </form>
-      </div>
+        <form>
+          <fieldset>
+            <legend>Vous êtes:</legend>
+            <div class="choix">
+              <label>
+              <input type="radio" name="statut" value="eleve">Elève
+              <label>
+                <input type="radio" name="statut" value="etudiant">Etudiant
+              </label>
+              <label>
+                <input type="radio" name="statut" value="professionnel">Professionnel
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Vos informations:</legend>
+          <label for="nom">Nom :</label>
+          <input type="text" id="nom" placeholder="Entrez votre nom" required><br><br>
+          <label for="prenom">Prénom :</label>
+          <input type="text" id="prenom" placeholder="Entrez votre prénom" required><br><br>
+          <label for="email">Email :</label>
+          <input type="text" id="email" placeholder="Entrez votre email" required><br><br>
+          <label for="message">Message :</label>
+          <textarea id="message" placeholder="Ecrivez votre message" height="100"></textarea><br><br>
+          <button type="submit">Envoyer</button>
+        
+        </fieldset>
+        </form>
+      
     </section>
 
     <!-- TODO :

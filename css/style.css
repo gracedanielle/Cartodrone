@@ -25,10 +25,10 @@
 }
 body{
   background-color: var(--couleur-fond);
-   letter-spacing:1px;
+  letter-spacing:1px;
   margin: 5px;
   line-height:30px ;
-  font-size: 18px;
+  font-size: 2Opx;
   padding: 10px;
 }
 .sr-only {
@@ -115,7 +115,7 @@ th, td{
  padding: 15px;
 }
 .grace{
-  background-image: url("../image b3/analysesol.png");
+  background-image: url("../images/analysesol.png");
   background-attachment: fixed;
   object-fit: contain;
 }
@@ -186,6 +186,9 @@ form{
 /*Formulaire*/
 form{
   background-color:#EBEDB8 ;
+}
+.choix input[type="radio"]{
+  transform: scale(0.3);
 }
 .message input {
    width: 400px;
