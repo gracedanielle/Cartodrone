@@ -20,9 +20,16 @@
 /* ===== OUTIL : texte lisible seulement par les lecteurs d'écran ===== */
 :root{
   --couleur-fond:#fffaf0;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+ 
 }
 body{
   background-color: var(--couleur-fond);
+   letter-spacing:1px;
+  margin: 5px;
+  line-height:30px ;
+  font-size: 18px;
+  padding: 10px;
 }
 .sr-only {
   position: absolute;
@@ -87,11 +94,24 @@ hr{
   justify-content: center;
   color:#6FB56A
 }
+/*Fichier fosse*/
+table{
+  border-collapse:collapse;
+  height: 300px;
+}
+th, td{
+  border: 3px solid black;
+  padding: 1px 1px;
+}
+.dani{
+  display: flex;
+  justify-content:space-around;
+}
 /*fichier analyse*/
 .analyse{
-  background-color: white;
-  width: 60%;
- margin-left: 300px;
+  background-color: #fffaf0;
+  width: 70%;
+ margin-left: 200px;
  padding: 15px;
 }
 .grace{
@@ -105,11 +125,30 @@ hr{
   height: 500px;
   object-fit: cover;
 }
+.carte{
+    background-color: #6FB56A;
+    border-radius: 50px;
+  }
+.carte a{
+  text-decoration: none;
+  color: white;
+  font-size: 50px;
+}
+.carte:hover{
+  box-shadow: black;
+}
+
 .contenu{
   display:flex;
   justify-content: space-between;
   align-items: center;
   gap:50px
+}
+/*Fichier A propos*/
+.contenant{
+  display: grid;
+  grid-template-columns: (2 1fr);
+  width: 50%;
 }
 /*Fichier contact*/
 .conteneur {
@@ -118,7 +157,11 @@ hr{
     gap: 5px;
     padding: 0;
 }
-/*Fichier A propos*/
+form{
+  display:grid;
+  grid-template-columns: (1 1fr);
+  justify-content: center;
+}
 
 .fraction {
     flex: 1;
@@ -141,16 +184,19 @@ hr{
 }
 
 /*Formulaire*/
+form{
+  background-color:#EBEDB8 ;
+}
 .message input {
-   width: 200px;
-   height: 50px;
+   width: 400px;
+   height: 80px;
    border-radius: 10px;
    transition: 0.4s ease;
 }
 
 .message textarea {
-   width: 200px;
-   height: 50px;
+   width: 400px;
+   height: 200px;
    border-radius: 10px;
    transition: 0.4s ease;
 }
@@ -172,6 +218,7 @@ hr{
    cursor: pointer;
    transition: transform 0.4s ease;
    font-size: medium;
+   margin-left: 130px;
 }
 .message button:hover {
    transform: scale(1.1);
@@ -319,7 +366,12 @@ hr{
 
 
 /* ===== PIED DE PAGE ===== */
-
+footer{
+  background-color: black;
+  color:beige;
+  display: flex;
+  justify-content: center;
+}
 
 /* ===== RESPONSIVE ===== */
 /*reponsive téléphone fichier contact*/

@@ -22,6 +22,13 @@
 
 
 // ===== OUTIL DE RECOMMANDATION (pages/recommandation.html) =====
-
+const selectCulture = document.querySelector(".culture");
+if (selectCulture) {
+  selectEtape.addEventListener("change", () => {
+    if (selectCulture.value !== "") {
+      window.location.href = "pages/recommandation.html#" + selectEtape.value;
+    }
+  });
+};
 
 // ===== FORMULAIRE DE CONTACT (pages/contact.html) =====
