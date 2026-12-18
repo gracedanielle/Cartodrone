@@ -19,7 +19,7 @@
 
 /* ===== OUTIL : texte lisible seulement par les lecteurs d'écran ===== */
 :root{
-  --couleur-fond:#fffaf0;
+  --couleur-fond:#fff3c4;
   font-family: Georgia, 'Times New Roman', Times, serif;
  
 }
@@ -63,23 +63,23 @@ body{
 }
 .logo{
   margin-bottom: 10px;
-  
 }
 .burger {
   display: none;
+  display: flex;
   flex-direction: column;
   gap: 5px;
   padding: 0.6rem;
-  border: 2px solid black;
   border-radius: 0.4rem;
   background: none;
   cursor: pointer;
 }
 
 .burger-barre {
+  display: none;
   width: 1.4rem;
   height: 3px;
-  background-color: black;
+  color: #000000;
 }
 
 .burger:focus-visible,
@@ -95,6 +95,16 @@ hr{
   display: flex;
   justify-content: center;
   width: 40%;
+}
+.bouton{
+  background-color: #6FB56A;
+  color:white;
+  font-size: xx-large;
+  text-decoration: none;
+  margin-left: 500px; 
+}
+.bouton:hover{
+  box-shadow: grey;
 }
 .sol{
   display:flex;
@@ -114,10 +124,17 @@ th, td{
   display: flex;
   justify-content:space-around;
 }
+.horizon{
+  width:50%;
+}
+.horizon img{
+   
+   margin-left: 0;
+}
 /*fichier analyse*/
 .analyse{
   background-color: #fffaf0;
-  opacity: 80%;
+  opacity: 95%;
   width: 70%;
  margin-left: 200px;
  padding: 15px;
@@ -271,42 +288,16 @@ small {
 }
 
 .menu a:hover {
-  background-color: green;
+  background-color: rgb(131, 139, 131);
 }
 
 
-/* Ordinateur : menu horizontal, plus de burger */
-@media (min-width: 700px) {
-  .burger {
-    display: none;
-  }
 
-  .menu {
-    display: block;
-    width: auto;
-  }
-
-  .menu ul {
-    display: flex;
-    gap: 0.25rem;
-    padding: 0;
-  }
-
-  .menu a {
-    border-left: 0;
-    border-bottom: 4px solid transparent;
-    padding: 1rem 0.75rem 0.75rem;
-  }
-
-  .menu a.actif {
-    border-bottom-color: black;
-  }
-}
 
 
 /* Téléphone : le menu est caché tant que .ouvert n'est pas posée */
 .menu {
-  display: none;
+ 
   width: 100%;
 }
 
@@ -329,7 +320,8 @@ small {
 }
 
 .menu a:hover {
-  background-color: white;
+  background-color: rgb(43, 62, 50);
+  color: white;
 }
 
 
@@ -360,15 +352,7 @@ small {
     border-bottom-color: black
   }
 }
-.bouton{
-  display: flex;
-  justify-content:center;
-   margin-left: 200px;
-  background-color: #6FB56A;
-  color:white;
-  font-size: xx-large;
-  text-decoration: none;
-}
+
 
 
 /* ===== VARIABLES : charte graphique ===== */
