@@ -20,7 +20,6 @@
 
 // ===== MENU =====
 
-
 // ===== OUTIL DE RECOMMANDATION (pages/recommandation.html) =====
 const selectCulture = document.querySelector(".culture");
 if (selectCulture) {
@@ -32,3 +31,72 @@ if (selectCulture) {
 };
 
 // ===== FORMULAIRE DE CONTACT (pages/contact.html) =====
+const formulaire = document.getElementById("monFormulaire");
+formulaire.addEventListener("submit", function(event) {
+event.preventDefault();
+const nom = document.getElementById("nom").value.trim();
+
+    const prenom = document.getElementById("prenom").value.trim();
+
+    const email = document.getElementById("email").value.trim();
+
+    const statut = document.getElementById("statut").value;
+
+    const message = document.getElementById("message").value.trim();
+    const erreurNom = document.getElementById("erreurNom");
+    const erreurPrenom = document.getElementById("erreurPrenom");
+    const erreurEmail = document.getElementById("erreurEmail");
+    const erreurStatut = document.getElementById("erreurStatut");
+    const erreurMessage = document.getElementById("erreurMessage");
+    erreurNom.textContent = "";
+    erreurPrenom.textContent = "";
+    erreurEmail.textContent = "";
+    erreurStatut.textContent = "";
+    erreurMessage.textContent = "";
+
+    document.getElementById("confirmation").textContent = "";
+     let valide = true;
+     if (nom === "") {
+        erreurNom.textContent = "Veuillez entrer votre nom.";
+        valide = false;
+    }
+  if (prenom === "") {
+        erreurPrenom.textContent = "Veuillez entrer votre prénom.";
+        valide = false;
+    }
+    const modeleEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (email === "") {
+        erreurEmail.textContent = "Veuillez entrer votre email.";
+        valide = false;
+    } 
+    else if (!modeleEmail.test(email)) {
+        erreurEmail.textContent = "Adresse email invalide.";
+        valide = false;
+    }
+
+  if (statut === "") {
+        erreurStatut.textContent = "Veuillez choisir votre statut.";
+        valide = false;
+    }
+    if (message === "") {
+    erreurMessage.textContent = "Veuillez écrire un message.";
+        valide = false;
+    }
+    else if (message.length < 10) {
+        erreurMessage.textContent = "Le message doit contenir au moins 10 caractères.";
+        valide = false;
+    }
+
+    if (valide === true) {
+
+        document.getElementById("confirmation").textContent =
+            "Félicitations ! Votre formulaire est valide.";
+
+        // Réinitialiser le formulaire
+        formulaire.reset();
+
+    }
+
+
+});
