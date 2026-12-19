@@ -175,6 +175,12 @@ th, td{
   grid-template-columns: (2 1fr);
   width: 50%;
 }
+.terre{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap:50px;
+}
 
 /*Fichier contact*/
 .conteneur {
