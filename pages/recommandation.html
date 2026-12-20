@@ -15,7 +15,7 @@
 
 <body>
   <header class="entete">
-    <img class="logo" src="../image b3/logo.png" alt="logo du site" width="100px" height="100px">
+    <img class="logo" src="../images/logo.png" alt="logo du site" width="100px" height="100px">
     <button class="burger" type="button" aria-expanded="false" aria-controls="menu-principal">
       <span class="burger-barre" aria-hidden="true"></span>
       <span class="burger-barre" aria-hidden="true"></span>
@@ -36,26 +36,67 @@
   </header>
 
   <main>
-    <h1>Outil de recommandation de cultures</h1>
-    <nav>
-    <select class="culture">
-      <option value="">Culture envisagée</option>
-      <option value="#mais">Tomate</option>
-      <option value="#tomate">Soja</option>
-      <option value="#banane">Arachide</option>
-      <option value="#manioc">Anacarde</option>
-      <option value="#arachide">manioc</option>
-      <option value="#soja">Poivron</option>
-      <option value="#ananas">Banane plantain</option>
-    </select>
-    </nav>
-<section id="#mais"></section>
-<section id="#tomate"></section>
-<section id="#banane"></section>
-<section id="manioc"></section>
-<section id="#arachide"></section>
-<section id="#soja"></section>
-<section id="ananas"></section>
+    <section class="intro">
+      <h1>Outil de recommandation de cultures</h1>
+      <p>Selectionnez une culture pour vérifier si ces besoins correspondant aux caractéristiques de notre sol</p>
+    </section>
+    <section>
+      <h2>Carctéristiques du sol analysé</h2>
+      <div class="grille">
+        <div class="donnee">
+          <span>Parcelle</span>
+          <strong id="parcelle"></strong>
+        </div>
+        <div class="donnee">
+          <span>Profondeur analysée</span>
+          <strong id="profondeur"></strong>
+        </div>
+        <div class="donnee">
+          <span>pH du sol</span>
+          <strong id="ph-sol"></strong>
+        </div>
+        <div class="donnee">
+          <span>Azote</span>
+          <strong id="azote"></strong>
+        </div>
+        <div class="donnee">
+          <span>Phosphore</span>
+          <strong id="phosphore"></strong>
+        </div>
+        <div class="donnee">
+          <span>Potassium</span>
+          <strong id="potassium"></strong>
+        </div>
+        <div class="donnee">
+          <span>Matière organique</span>
+          <strong id="mo"></strong>
+        </div>
+      </div>
+      <div class="donnee">
+        <span>Texture</span>
+        <strong id="texture"></strong>
+      </div>
+      </div>
+    </section>
+    <section class="recherche">
+      <h2>Choisir une culture</h2>
+      <label for="culture">Saisissez une culture:</label>
+      <input type="text" id="culture" list="liste-cultures" placeholder="Exemple:manioc, tomate, banane..." autocomplete="off">
+      <datlist id="liste-cultures"></datlist>
+      <button type="button" id="btn-analyser">Analyser</button>
+      <p id="mmessg-erreur" class="erreur" aria-live="polite"></p>
+    </section>
+
+    <section id="resultat" class="resultat" aria-live="polite" hidden>
+      <h2>Résultat de l'analyse</h2>
+      <div id="statut" class="statut"></div>
+      <p id="resume-resultat"></p>
+      <h3>Détail des critères</h3>
+      <div id="details"></div>
+      <p class="note">
+        Cette recommandation est indicative, ellene remplace pas une analyse agronomiquecomplèteni l'avis d'un specialiste
+      </p>
+    </section>
     <!-- TODO :
       L'utilisateur choisit une culture. La page lui indique :
       - si la culture peut réussir ou non dans les conditions actuelles du sol ;
