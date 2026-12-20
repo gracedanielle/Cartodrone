@@ -114,6 +114,8 @@ hr{
   font-size: 35px ;
 }
 .panneau {
+  display: flex;
+  justify-content: center;
   background-color: #fff;
   font-size: 18px;
   padding: 3px 3px;
@@ -194,6 +196,17 @@ th, td{
   align-items: center;
   gap:50px
 }
+/*Fichier recommandation*/
+.grille{
+   width: 50%;
+}
+.intro{
+  color:white;
+  background-image: url(../images/recom.jpg);
+  object-fit: contain;
+  background-attachment: scroll;
+  font-weight: bold;
+}
 /*Fichier A propos*/
 .contenant{
   display: grid;
@@ -240,8 +253,11 @@ th, td{
     margin-left: 300px;
     background-color: EBEDB8;
     padding: 25px;
-    border-radius: 10px;
-    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 10px;  
+}
+.messages{
+  background-image: url(../images/contact.jpg);
+  padding: 10px;
 }
 h1 {
     text-align: center;

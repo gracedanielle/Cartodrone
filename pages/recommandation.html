@@ -36,55 +36,78 @@
   </header>
 
   <main>
-    <section class="intro">
+    <section>
       <h1>Outil de recommandation de cultures</h1>
       <p>Selectionnez une culture pour vérifier si ces besoins correspondant aux caractéristiques de notre sol</p>
-    </section>
-    <section>
+      </section>
+    
+    <section class="intro">
       <h2>Carctéristiques du sol analysé</h2>
-      <div class="grille">
-        <div class="donnee">
-          <span>Parcelle</span>
-          <strong id="parcelle"></strong>
+      <ul>
+        <div class="grille">
+          <div class="donnee">
+            <li><span>Parcelle</span></li>
+            <strong id="parcelle"></strong>
+            <p>portion de terrain délimitée, exploitée ou analysée comme une unité distincte. Chaque parcelle a ses
+              propres caractéristiques de sol et son historique de culture.</p>
+          </div>
+          <div class="donnee">
+            <li><span>Profondeur analysée</span></li>
+            <p>épaisseur de sol sur laquelle l'échantillon a été prélevé (par exemple 0-20 cm). Elle correspond en
+              général à la zone où se développent la plupart des racines.</p>
+            <strong id="profondeur"></strong>
+          </div>
+          <div class="donnee">
+            <li><span>pH du sol</span></li>
+            <strong id="ph-sol"></strong>
+            <p>mesure de l'acidité ou de l'alcalinité du sol, sur une échelle de 0 à 14. En dessous de 7, le sol est
+              acide ; à 7, il est neutre ; au-dessus de 7, il est basique. Il influence la disponibilité des nutriments
+              pour les plantes (la tomate préfère un pH d'environ 6 à 6,8).</p>
+          </div>
+          <div class="donnee">
+            <li><span>Azote</span></li>
+            <strong id="azote"></strong>
+            <p>élément nutritif essentiel à la croissance des feuilles et des tiges, et au verdissement des plantes. Un
+              manque provoque un jaunissement et un ralentissement de la croissance.</p>
+          </div>
+          <div class="donnee">
+            <li><span>Phosphore</span></li>
+            <strong id="phosphore"></strong>
+            <p>élément favorisant le développement des racines, la floraison et la fructification. Il est important
+              surtout en début de culture.</p>
+          </div>
+          <div class="donnee">
+            <li><span>Potassium</span></li>
+            <strong id="potassium"></strong>
+            <p>élément qui améliore la qualité des fruits (goût, couleur, conservation) et la résistance des plantes aux
+              maladies et au stress hydrique.
+            </p>
+          </div>
+          <div class="donnee">
+            <li><span>Matière organique</span></li>
+            <strong id="mo"></strong>
+            <p>ensemble des résidus végétaux et animaux en décomposition (humus, compost, etc.). Elle améliore la
+              structure du sol, sa rétention en eau et en éléments nutritifs, et stimule l'activité biologique.</p>
+          </div>
         </div>
         <div class="donnee">
-          <span>Profondeur analysée</span>
-          <strong id="profondeur"></strong>
+          <li><span>Texture</span></li>
+          <strong id="texture"></strong>
+          <p>proportion des particules minérales du sol (sable, limon, argile). Elle détermine le drainage, l'aération
+            et la capacité de rétention en eau : un sol sableux draine vite, un sol argileux retient l'eau, un sol
+            limoneux se situe entre les deux.
+          </p>
         </div>
-        <div class="donnee">
-          <span>pH du sol</span>
-          <strong id="ph-sol"></strong>
-        </div>
-        <div class="donnee">
-          <span>Azote</span>
-          <strong id="azote"></strong>
-        </div>
-        <div class="donnee">
-          <span>Phosphore</span>
-          <strong id="phosphore"></strong>
-        </div>
-        <div class="donnee">
-          <span>Potassium</span>
-          <strong id="potassium"></strong>
-        </div>
-        <div class="donnee">
-          <span>Matière organique</span>
-          <strong id="mo"></strong>
-        </div>
-      </div>
-      <div class="donnee">
-        <span>Texture</span>
-        <strong id="texture"></strong>
-      </div>
-      </div>
+      </ul>
     </section>
     <section class="recherche">
       <h2>Choisir une culture</h2>
       <label for="culture">Saisissez une culture:</label>
-      <input type="text" id="culture" list="liste-cultures" placeholder="Exemple:manioc, tomate, banane..." autocomplete="off">
-      <datlist id="liste-cultures"></datlist>
+      <input type="text" id="culture" list="liste-cultures" placeholder="Exemple:manioc, tomate, banane..."
+        autocomplete="off">
+      <datalist id="liste-cultures"></datalist>
       <button type="button" id="btn-analyser">Analyser</button>
-      <p id="mmessg-erreur" class="erreur" aria-live="polite"></p>
+      <p id="mmessage-erreur" class="erreur" aria-live="polite"></p>
     </section>
 
     <section id="resultat" class="resultat" aria-live="polite" hidden>
@@ -94,7 +117,8 @@
       <h3>Détail des critères</h3>
       <div id="details"></div>
       <p class="note">
-        Cette recommandation est indicative, ellene remplace pas une analyse agronomiquecomplèteni l'avis d'un specialiste
+        Cette recommandation est indicative, ellene remplace pas une analyse agronomiquecomplèteni l'avis d'un
+        specialiste
       </p>
     </section>
     <!-- TODO :

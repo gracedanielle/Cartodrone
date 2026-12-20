@@ -130,6 +130,48 @@ window.addEventListener('scroll', () => {
 
 
 // ===== OUTIL DE RECOMMANDATION (pages/recommandation.html) =====
+// Récupération des éléments HTML
+/*const champCulture = document.querySelector("#culture");
+const boutonAnalyser = document.querySelector("#btn-analyser");
+const resultat = document.querySelector("#resultat");
+console.log(analyseSol.ph);
+console.log(analyseSol.texture);
+console.log(analyseSol.azote);
+
+besoinsCultures.forEach((culture) => {
+  console.log(culture.nom);
+});                
+console.log(cultureChoisie); 
+function analyserCulture(culture) {
+
+  const phCorrect =
+    analyseSol.ph >= culture.phMin &&
+    analyseSol.ph <= culture.phMax;
+
+  
+  const azoteCorrect =
+    analyseSol.azote >= culture.azote;
+
+  const phosphoreCorrect =
+    analyseSol.phosphore >= culture.phosphore;
+  const potassiumCorrect =
+    analyseSol.potassium >= culture.potassium;
+  const moCorrect =
+    analyseSol.matiereOrganique >= culture.matiereOrganiqueMin;
+
+  const textureCorrecte =
+    culture.textures.includes(analyseSol.texture);
+
+  return {
+    phCorrect,
+    azoteCorrect,
+    phosphoreCorrect,
+    potassiumCorrect,
+    moCorrect,
+    textureCorrecte
+  };
+}
+*/
 
 
 // ===== FORMULAIRE DE CONTACT (pages/contact.html) =====
